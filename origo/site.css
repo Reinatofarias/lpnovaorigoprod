@@ -92,3 +92,6 @@ img{max-width:100%}
 .car:not(.no-inicio) .car-trilho{-webkit-mask-image:linear-gradient(90deg,transparent,#000 60px,#000 calc(100% - 90px),transparent);mask-image:linear-gradient(90deg,transparent,#000 60px,#000 calc(100% - 90px),transparent)}
 .car.no-fim .car-trilho{-webkit-mask-image:linear-gradient(90deg,transparent,#000 60px,#000);mask-image:linear-gradient(90deg,transparent,#000 60px,#000)}
 .car.no-fim.no-inicio .car-trilho{-webkit-mask-image:none;mask-image:none}
+/* menu do topo: cada item em uma linha, também em telas médias */
+.nav-links a{white-space:nowrap}
+@media (min-width:861px) and (max-width:1020px){.nav-links{gap:18px!important}}
