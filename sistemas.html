@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sistemas e aplicativos sob medida para empresas · Origo Company</title>
-<meta name="description" content="Um sistema feito para a sua empresa, com 3 áreas à sua escolha, dados importados, equipe treinada e 30 dias de ajustes. Valor fechado de R$ 4.000.">
+<meta name="description" content="Um sistema feito para o jeito que a sua empresa trabalha: agenda, vendas e financeiro em uma tela só. Planos a partir de R$ 4.000.">
 <meta name="theme-color" content="#070A1F">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -17,7 +17,7 @@
 <link rel="icon" href="/origo/assets/simbolo-origo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/origo/site.css">
 <link rel="stylesheet" href="/origo/sistemas.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -34,130 +34,148 @@
 </header>
 
 <main>
-<section id="inicio" class="ab luz-area">
-<div class="luz" aria-hidden="true"></div>
-<div class="cx ab-venda">
-<div class="ab-txt">
-<h1>Pare de perder venda e tempo <span class="grad">com caderno e planilha.</span></h1>
-<p class="apoio">Tenha um sistema feito para a sua empresa, com agenda, vendas e financeiro no mesmo lugar. A Origo desenha, constrói, traz os seus dados e treina a sua equipe.</p>
+<section id="inicio" class="ab">
+<div class="cx ab-topo">
+<h1>A sua empresa cabe <span class="grad">em uma tela só.</span></h1>
+<div class="ab-lado">
+<p>A Origo cria o sistema da sua empresa, do jeito que ela trabalha. Você sai do caderno, da planilha e do WhatsApp perdido.</p>
 <a class="btn b1 g" href="#oferta">Quero o meu sistema</a>
-<ul class="ab-seg">
-<li>Valor do projeto fechado antes de começar</li>
-<li>Você aprova as telas ou recebe o dinheiro de volta</li>
-<li>30 dias de ajustes depois de pronto</li>
-</ul>
 </div>
-<div>
-<div class="telas">
-<div class="tela"><img src="/origo/assets/sistemas/invertech.webp" alt="Sistema com a lista do que precisa de atenção e os serviços do dia" width="1360" height="850" fetchpriority="high" decoding="async"></div>
-<div class="fone"><img src="/origo/assets/sistemas/invertech-celular.webp" alt="O mesmo sistema aberto no celular" width="560" height="1212" decoding="async"></div>
 </div>
-<p class="nota ab-nota">Sistema feito para a Invertech Clima. Telas reais, dados fictícios.</p>
+<div class="cx">
+<div class="cmp" id="cmp">
+<picture>
+<source media="(max-width:700px)" srcset="/origo/assets/sistemas/agenda-celular.webp" width="780" height="615">
+<img src="/origo/assets/sistemas/invertech-agenda.webp" alt="A mesma agenda dentro do sistema: quatro serviços com hora, cliente, valor e situação" width="1360" height="850" fetchpriority="high" decoding="async">
+</picture>
+<div class="cad" aria-hidden="true">
+<div class="folha">
+<p class="f-data">quarta, 30/12</p>
+<p>8h Helena <em>pagou??</em></p>
+<p>10h Mercado <u class="so-d">ligar antes!!</u></p>
+<p>14h Igor <s>15h</s></p>
+<p>16h escritório <span class="so-d">(endereço?)</span></p>
+<p class="so-d">cobrar a Fernanda hoje!</p>
+<p class="so-d"><s>comprar gás</s> ver com Caio</p>
+<span class="postit">quanto entrou em novembro?</span>
+<span class="postit outro">orçamento do Igor: 650 ou 560?</span>
 </div>
+</div>
+<i class="cmp-linha" aria-hidden="true"><b></b></i>
+<input id="cmp-r" type="range" min="0" max="100" value="50" aria-label="Arraste para comparar o caderno com o sistema">
+</div>
+<p class="legenda">Arraste para ver o mesmo dia no caderno e no sistema. Tela real da Invertech Clima, com dados fictícios.</p>
 </div>
 </section>
 
-<section id="rotina" class="dor">
+<section id="rotina" class="papel">
 <div class="cx">
-<div class="cases-topo rv">
-<h2>Você reconhece <span class="grad">a sua empresa aqui?</span></h2>
-</div>
-<div class="dor-lista rv">
-<div class="dor-l"><p><strong>O cliente pediu orçamento e ninguém retornou.</strong> Ele fechou com quem respondeu primeiro.</p><p class="vira">Seu sistema mostra quem precisa de retorno hoje.</p></div>
-<div class="dor-l"><p><strong>A agenda mora no WhatsApp de uma pessoa.</strong> Se ela falta, a empresa para.</p><p class="vira">A equipe inteira vê a mesma agenda.</p></div>
-<div class="dor-l"><p><strong>A planilha tem três versões.</strong> Ninguém sabe qual está certa.</p><p class="vira">Um cadastro só, com um acesso por pessoa.</p></div>
-<div class="dor-l"><p><strong>O mês fecha e você não sabe quanto sobrou.</strong> Você decide no escuro.</p><p class="vira">Entradas e saídas ficam na mesma tela.</p></div>
-</div>
+<h2>O improviso cobra <br>todo dia.</h2>
+<ul>
+<li class="rv"><strong>O cliente pediu orçamento e ninguém retornou.</strong><span>Ele fechou com quem respondeu primeiro.</span></li>
+<li class="rv"><strong>A agenda mora no WhatsApp de uma pessoa.</strong><span>Se ela falta, a empresa para.</span></li>
+<li class="rv"><strong>A planilha tem três versões.</strong><span>Ninguém sabe qual está certa.</span></li>
+<li class="rv"><strong>O mês fechou e você não sabe quanto sobrou.</strong><span>A próxima decisão sai no escuro.</span></li>
+</ul>
 </div>
 </section>
 
 <section id="conta">
 <div class="cx conta">
-<div class="cases-topo rv">
-<h2>Quanto custa <span class="grad">continuar no improviso?</span></h2>
-<p class="apoio">Pense no tempo que a equipe gasta procurando informação, refazendo planilha e cobrando resposta. Coloque os números da sua empresa.</p>
+<div class="conta-num" aria-live="polite">
+<h2>Em um ano, o tempo perdido custa</h2>
+<strong id="o-ano">R$&nbsp;7.800</strong>
+<p id="o-frase">Um sistema próprio começa em R$&nbsp;4.000.</p>
 </div>
-<div class="conta-caixa rv">
 <div class="conta-campos">
 <label for="c-horas"><span>Horas perdidas por semana, somando a equipe</span><output id="o-horas" for="c-horas">6 horas</output></label>
 <input id="c-horas" type="range" min="1" max="40" value="6">
 <label for="c-valor"><span>Custo de uma hora de trabalho</span><output id="o-valor" for="c-valor">R$&nbsp;25</output></label>
 <input id="c-valor" type="range" min="10" max="150" step="5" value="25">
+<p class="nota">Ajuste com os números da sua empresa. A conta é horas x custo x 52 semanas.</p>
 </div>
-<div class="conta-total" aria-live="polite">
-<span>Em um ano, esse tempo custa</span>
-<strong id="o-ano">R$&nbsp;7.800</strong>
-<span id="o-frase">O sistema custa R$&nbsp;4.000, uma vez.</span>
-</div>
-</div>
-<p class="nota">A conta é horas por semana x custo da hora x 52 semanas. Os valores iniciais são só um exemplo.</p>
 </div>
 </section>
 
-<section id="cases">
-<div class="cx provas">
-<div class="cases-topo rv">
-<h2>Sistemas que já <span class="grad">saíram do papel</span></h2>
+<section id="cases" class="provas">
+<div class="cx provas-topo rv">
+<h2>Cada negócio, <span class="grad">um sistema diferente.</span></h2>
+<p>Todos feitos pela Origo, a partir da rotina de quem usa.</p>
 </div>
-<div class="pv-grade rv">
-<article class="pv"><img src="/origo/assets/sistemas/invertech-agenda.webp" alt="Tela do sistema: Invertech Clima" width="1360" height="850" loading="lazy" decoding="async"><div><h3>Invertech Clima</h3><span>Climatização</span><p>Orçamento aprovado por link, agenda dos técnicos e lembrete de limpeza.</p></div></article>
-<article class="pv"><img src="/origo/assets/sistemas/matheus-os.webp" alt="Tela do sistema: Matheus OS" width="1360" height="850" loading="lazy" decoding="async"><div><h3>Matheus OS</h3><span>Consultório de psicologia</span><p>Agenda, pacientes, WhatsApp e financeiro em um lugar.</p></div></article>
-<article class="pv"><img src="/origo/assets/sistemas/anima-kids.webp" alt="Tela do sistema: Anima Kids" width="1360" height="850" loading="lazy" decoding="async"><div><h3>Anima Kids</h3><span>Festas infantis</span><p>Vendas, proposta online e o tempo de cada criança no celular.</p></div></article>
-<article class="pv"><img src="/origo/assets/sistemas/proclamai360.webp" alt="Tela do sistema: Proclamai360" width="1360" height="850" loading="lazy" decoding="async"><div><h3>Proclamai360</h3><span>Igreja</span><p>Pessoas, escalas, eventos e financeiro com um acesso por líder.</p></div></article>
-<article class="pv"><img src="/origo/assets/sistemas/painel-jonas.webp" alt="Tela do sistema: Jonas da Prestação" width="1200" height="487" loading="lazy" decoding="async"><div><h3>Jonas da Prestação</h3><span>Mandato de vereador</span><p>Visitas, cliques e campanhas por bairro em um painel.</p></div></article>
-<article class="pv"><img src="/origo/assets/sistemas/painel-josimara.webp" alt="Tela do sistema: Dra. Josimara Lima" width="1200" height="443" loading="lazy" decoding="async"><div><h3>Dra. Josimara Lima</h3><span>Advocacia previdenciária</span><p>Cada contato do site e a situação do atendimento.</p></div></article>
+<div class="esteira" tabindex="0" role="group" aria-label="Sistemas feitos pela Origo">
+<div class="esteira-f">
+<figure><img src="/origo/assets/sistemas/invertech.webp" alt="Tela do sistema: Invertech Clima" width="1360" height="850" loading="lazy" decoding="async"><figcaption><strong>Invertech Clima</strong> Climatização</figcaption></figure>
+<figure><img src="/origo/assets/sistemas/matheus-os.webp" alt="Tela do sistema: Matheus OS" width="1360" height="850" loading="lazy" decoding="async"><figcaption><strong>Matheus OS</strong> Consultório de psicologia</figcaption></figure>
+<figure><img src="/origo/assets/sistemas/anima-kids.webp" alt="Tela do sistema: Anima Kids" width="1360" height="850" loading="lazy" decoding="async"><figcaption><strong>Anima Kids</strong> Festas infantis</figcaption></figure>
+<figure><img src="/origo/assets/sistemas/proclamai360.webp" alt="Tela do sistema: Proclamai360" width="1360" height="850" loading="lazy" decoding="async"><figcaption><strong>Proclamai360</strong> Igreja</figcaption></figure>
+<figure><img src="/origo/assets/sistemas/painel-jonas.webp" alt="Tela do sistema: Jonas da Prestação" width="1200" height="487" loading="lazy" decoding="async"><figcaption><strong>Jonas da Prestação</strong> Mandato de vereador</figcaption></figure>
+<figure><img src="/origo/assets/sistemas/painel-josimara.webp" alt="Tela do sistema: Dra. Josimara Lima" width="1200" height="443" loading="lazy" decoding="async"><figcaption><strong>Dra. Josimara Lima</strong> Advocacia previdenciária</figcaption></figure>
+<figure aria-hidden="true"><img src="/origo/assets/sistemas/invertech.webp" alt="" width="1360" height="850" loading="lazy" decoding="async"><figcaption><strong>Invertech Clima</strong> Climatização</figcaption></figure>
+<figure aria-hidden="true"><img src="/origo/assets/sistemas/matheus-os.webp" alt="" width="1360" height="850" loading="lazy" decoding="async"><figcaption><strong>Matheus OS</strong> Consultório de psicologia</figcaption></figure>
+<figure aria-hidden="true"><img src="/origo/assets/sistemas/anima-kids.webp" alt="" width="1360" height="850" loading="lazy" decoding="async"><figcaption><strong>Anima Kids</strong> Festas infantis</figcaption></figure>
+<figure aria-hidden="true"><img src="/origo/assets/sistemas/proclamai360.webp" alt="" width="1360" height="850" loading="lazy" decoding="async"><figcaption><strong>Proclamai360</strong> Igreja</figcaption></figure>
+<figure aria-hidden="true"><img src="/origo/assets/sistemas/painel-jonas.webp" alt="" width="1200" height="487" loading="lazy" decoding="async"><figcaption><strong>Jonas da Prestação</strong> Mandato de vereador</figcaption></figure>
+<figure aria-hidden="true"><img src="/origo/assets/sistemas/painel-josimara.webp" alt="" width="1200" height="443" loading="lazy" decoding="async"><figcaption><strong>Dra. Josimara Lima</strong> Advocacia previdenciária</figcaption></figure>
 </div>
-<p class="nota">Telas reais, dados fictícios.</p>
+</div>
+<div class="cx">
+<p class="legenda">Telas reais, dados fictícios.</p>
 <figure class="fala rv">
-<blockquote>“Quero deixar aqui minha super recomendação para os serviços de marketing e automação dessa equipe! O trabalho deles é incrível, e o Renato faz toda a diferença: ele é muito atencioso e acompanha os processos de perto.”</blockquote>
+<blockquote>“O trabalho deles é incrível, e o Renato faz toda a diferença: ele é muito atencioso e acompanha os processos de perto.”</blockquote>
 <figcaption><strong>Robert Silva</strong>, em avaliação no Google. A Origo tem nota 5,0 e mais de 200 empresas atendidas.</figcaption>
 </figure>
-<a class="btn b1 g meio" href="#oferta">Quero um sistema assim</a>
 </div>
 </section>
 
 <section id="oferta" class="oferta">
 <div class="cx">
-<div class="cases-topo rv">
-<h2>Tudo o que você recebe <span class="grad">por R$&nbsp;4.000</span></h2>
-<p class="apoio">Escolha até 3 áreas para começar. O resto já está dentro do valor.</p>
+<div class="of-topo rv">
+<h2>Monte o seu <span class="grad">sistema.</span></h2>
+<p>Marque o que a sua empresa precisa. A gente mostra o plano certo.</p>
 </div>
 <fieldset class="areas rv">
-<legend>Por onde a sua empresa começa?</legend>
-<label class="area"><input type="checkbox" name="area" value="Agenda"><span><strong>Agenda</strong><small>quem atende, onde e a que horas</small></span></label>
+<legend class="vh">Áreas do sistema</legend>
+<label class="area"><input type="checkbox" name="area" value="Agenda"><span><strong>Agenda</strong><small>quem, onde e a que horas</small></span></label>
 <label class="area"><input type="checkbox" name="area" value="Vendas e orçamento"><span><strong>Vendas e orçamento</strong><small>cada contato na etapa certa</small></span></label>
-<label class="area"><input type="checkbox" name="area" value="Financeiro"><span><strong>Financeiro</strong><small>o que entrou, o que saiu e o que falta</small></span></label>
-<label class="area"><input type="checkbox" name="area" value="Ordem de serviço"><span><strong>Ordem de serviço</strong><small>do pedido até o recibo</small></span></label>
-<label class="area"><input type="checkbox" name="area" value="Clientes"><span><strong>Clientes</strong><small>cadastro e histórico em um lugar</small></span></label>
-<label class="area"><input type="checkbox" name="area" value="Estoque"><span><strong>Estoque</strong><small>o que tem e o que está acabando</small></span></label>
-<label class="area"><input type="checkbox" name="area" value="Área do cliente"><span><strong>Área do cliente</strong><small>ele acompanha e aprova por link</small></span></label>
-<label class="area"><input type="checkbox" name="area" value="Painel de resultados"><span><strong>Painel de resultados</strong><small>os números da empresa em uma tela</small></span></label>
+<label class="area"><input type="checkbox" name="area" value="Financeiro"><span><strong>Financeiro</strong><small>o que entrou e o que falta</small></span></label>
+<label class="area"><input type="checkbox" name="area" value="Ordem de serviço"><span><strong>Ordem de serviço</strong><small>do pedido ao recibo</small></span></label>
+<label class="area"><input type="checkbox" name="area" value="Clientes"><span><strong>Clientes</strong><small>cadastro e histórico</small></span></label>
+<label class="area"><input type="checkbox" name="area" value="Estoque"><span><strong>Estoque</strong><small>o que tem e o que acaba</small></span></label>
+<label class="area"><input type="checkbox" name="area" value="Área do cliente"><span><strong>Área do cliente</strong><small>ele aprova por link</small></span></label>
+<label class="area"><input type="checkbox" name="area" value="Painel de resultados"><span><strong>Painel de resultados</strong><small>os números em uma tela</small></span></label>
 </fieldset>
-<div class="of-grade">
-<div class="of-listas rv">
-<div><h3>O que está incluso</h3><ul><li><strong>Desenho antes de construir</strong><span>Você vê e aprova as telas antes de a gente começar.</span></li><li><strong>As 3 áreas que você escolheu</strong><span>Feitas para a sua rotina e ligadas entre si.</span></li><li><strong>Celular e computador</strong><span>A equipe usa de onde estiver, com ícone na tela inicial.</span></li><li><strong>Um acesso para cada pessoa</strong><span>Cada um vê só o que precisa ver.</span></li><li><strong>A sua marca</strong><span>Seu logo e suas cores em todas as telas.</span></li></ul></div>
-<div><h3>Vai junto, sem custo a mais</h3><ul><li><strong>Página de contato ligada ao sistema</strong><span>Quem preenche já entra na sua lista de clientes.</span></li><li><strong>Seus dados trazidos da planilha</strong><span>Você não começa do zero nem digita tudo de novo.</span></li><li><strong>Treinamento gravado</strong><span>Quem entrar na equipe depois aprende sozinho.</span></li><li><strong>30 dias de ajustes</strong><span>A equipe usa, sente falta de algo e a gente acerta.</span></li></ul></div>
+<p id="escolha" class="of-escolha" aria-live="polite">Comece marcando o que mais dá trabalho hoje.</p>
+<div class="planos">
+<article class="plano" id="p-essencial" data-plano="Essencial">
+<h3>Essencial</h3>
+<p class="pl-sub">Para organizar o que mais dói</p>
+<p class="pl-valor"><small></small><strong>R$&nbsp;4.000</strong><span>Pago uma vez</span></p>
+<a class="btn b1" data-msg="Olá, quero o sistema Essencial para a minha empresa" href="https://wa.me/5581985647633?text=Ol%C3%A1%2C%20quero%20o%20sistema%20Essencial%20para%20a%20minha%20empresa%20(site%2C%20sistemas%20oferta)">Quero o Essencial</a>
+<ul><li>2 áreas à sua escolha</li><li>Até 5 pessoas usando</li><li>Telas desenhadas e aprovadas por você</li><li>No celular e no computador, com a sua marca</li><li>Treinamento gravado</li><li>30 dias de ajustes</li></ul>
+</article>
+<article class="plano" id="p-completo" data-plano="Completo">
+<h3>Completo</h3>
+<p class="pl-sub">Para a empresa inteira trabalhar junto</p>
+<p class="pl-valor"><small></small><strong>R$&nbsp;8.000</strong><span>Pago uma vez</span></p>
+<a class="btn b1" data-msg="Olá, quero o sistema Completo para a minha empresa" href="https://wa.me/5581985647633?text=Ol%C3%A1%2C%20quero%20o%20sistema%20Completo%20para%20a%20minha%20empresa%20(site%2C%20sistemas%20oferta)">Quero o Completo</a>
+<ul><li>4 áreas ligadas entre si</li><li>Até 20 pessoas, cada uma com o seu acesso</li><li>Tudo o que vai no Essencial</li><li>Seus dados trazidos da planilha</li><li>Página de contato que já cadastra o cliente</li><li>60 dias de ajustes</li></ul>
+</article>
+<article class="plano" id="p-sob-medida" data-plano="Sob medida">
+<h3>Sob medida</h3>
+<p class="pl-sub">Para operações com regras próprias</p>
+<p class="pl-valor"><small>a partir de</small><strong>R$&nbsp;12.000</strong><span>Valor fechado na proposta</span></p>
+<a class="btn b1" data-msg="Olá, quero o sistema Sob medida para a minha empresa" href="https://wa.me/5581985647633?text=Ol%C3%A1%2C%20quero%20o%20sistema%20Sob%20medida%20para%20a%20minha%20empresa%20(site%2C%20sistemas%20oferta)">Quero o Sob medida</a>
+<ul><li>Quantas áreas a operação pedir</li><li>Tudo o que vai no Completo</li><li>Integração com WhatsApp e outros programas</li><li>IA para responder e organizar atendimentos</li><li>90 dias de ajustes</li></ul>
+</article>
 </div>
-<div class="of-preco rv">
-<span class="of-rot">Sistema completo com 3 áreas</span>
-<strong class="of-valor">R$&nbsp;4.000</strong>
-<span>Valor fechado do projeto, pago uma vez. No primeiro ano, dá cerca de R$&nbsp;333 por mês.</span>
-<p id="escolha" class="of-escolha" aria-live="polite">Marque as áreas acima ou decida com a gente na conversa.</p>
-<a id="cta-oferta" class="btn b1" data-msg="Olá, quero o sistema de R$&nbsp;4.000 para a minha empresa" href="https://wa.me/5581985647633?text=Ol%C3%A1%2C%20quero%20o%20sistema%20de%20R%24%204.000%20para%20a%20minha%20empresa%20(site%2C%20sistemas%20oferta)">Quero o meu sistema</a>
-<span class="of-seg">Se não aprovar as telas, você recebe o dinheiro de volta.</span>
-<small>Hospedagem e suporte depois dos 30 dias entram na proposta, com o valor escrito antes de você decidir.</small>
-</div>
-</div>
+<p class="nota of-nota">Hospedagem e suporte depois do período de ajustes têm valor à parte, escrito na proposta antes de você decidir.</p>
 </div>
 </section>
 
-<section id="garantia">
-<div class="cx gar rv">
-<h2>O risco fica <span class="grad">com a gente.</span></h2>
-<div>
-<p>Antes de construir, a gente mostra as telas do seu sistema. Se elas não forem o que a sua empresa precisa, devolvemos tudo o que você pagou e o projeto para ali.</p>
-<p>Aprovou, o sistema é construído. Depois de pronto, você ainda tem 30 dias de ajustes com a equipe usando.</p>
-</div>
+<section id="garantia" class="papel gar">
+<div class="cx">
+<h2>Você só segue se gostar do que viu.</h2>
+<p>Antes de construir, a gente mostra as telas do seu sistema. Se elas não forem o que a sua empresa precisa, você recebe de volta tudo o que pagou.</p>
 </div>
 </section>
 
@@ -167,7 +185,7 @@
 <ol class="rv">
 <li><b aria-hidden="true">1</b><strong>Você conta a sua rotina</strong><span>Uma conversa para entender como o trabalho acontece hoje e onde ele trava.</span></li>
 <li><b aria-hidden="true">2</b><strong>Você aprova o desenho</strong><span>A gente mostra as telas e o prazo de entrega. Só depois do seu ok o sistema começa a ser construído.</span></li>
-<li><b aria-hidden="true">3</b><strong>Sua equipe usa e a gente ajusta</strong><span>Os dados entram, a equipe é treinada e você tem 30 dias de ajustes com o sistema em uso.</span></li>
+<li><b aria-hidden="true">3</b><strong>Sua equipe usa e a gente ajusta</strong><span>A equipe recebe o treinamento, e os ajustes do seu plano acontecem com o sistema já em uso.</span></li>
 </ol>
 </div>
 </section>
@@ -176,24 +194,22 @@
 <div class="cx duv">
 <h2 class="rv">Dúvidas</h2>
 <div>
-<details><summary>E se eu precisar de mais de 3 áreas?<span class="mais" aria-hidden="true">+</span></summary><p>Você começa pelas 3 que mais pesam e acrescenta as outras depois. Cada área nova tem um valor combinado antes.</p></details>
-<details><summary>Os sistemas mostrados aqui custaram R$&nbsp;4.000?<span class="mais" aria-hidden="true">+</span></summary><p>Eles têm mais áreas do que o pacote inicial, então servem para mostrar até onde um sistema pode chegar. Os R$&nbsp;4.000 valem para o sistema com 3 áreas descrito nesta página.</p></details>
-<details><summary>Tem mensalidade?<span class="mais" aria-hidden="true">+</span></summary><p>O projeto é pago uma vez. A hospedagem e o suporte depois dos 30 dias têm um valor à parte, que vai escrito na proposta antes de você decidir.</p></details>
+<details><summary>Qual plano serve para mim?<span class="mais" aria-hidden="true">+</span></summary><p>Se o problema está em um ou dois pontos, o Essencial resolve. Se a informação passa por várias pessoas, o Completo evita trabalho repetido. Na conversa a gente indica o menor que atende.</p></details>
+<details><summary>Dá para começar pelo Essencial e crescer?<span class="mais" aria-hidden="true">+</span></summary><p>Dá. O sistema já nasce preparado para receber outras áreas, e cada uma tem o valor combinado antes.</p></details>
+<details><summary>Quanto custaram os sistemas mostrados aqui?<span class="mais" aria-hidden="true">+</span></summary><p>Cada um teve o seu escopo, e vários têm mais áreas do que o Essencial. Eles mostram até onde um sistema pode chegar. O que entra em cada plano está descrito acima.</p></details>
+<details><summary>Tem mensalidade?<span class="mais" aria-hidden="true">+</span></summary><p>O projeto é pago uma vez. A hospedagem e o suporte depois do período de ajustes têm um valor à parte, que vai escrito na proposta antes de você decidir.</p></details>
+<details><summary>O que conta como ajuste?<span class="mais" aria-hidden="true">+</span></summary><p>Correções e melhorias no que foi combinado: um campo que faltou, uma ordem que confunde, um relatório que precisa de outro filtro. Área nova é um projeto à parte.</p></details>
 <details><summary>Por que não usar um sistema pronto?<span class="mais" aria-hidden="true">+</span></summary><p>Se um pronto resolver, a gente fala na primeira conversa. O sob medida vale a pena quando a sua equipe precisa mudar o jeito de trabalhar para caber no programa.</p></details>
-<details><summary>Funciona no celular?<span class="mais" aria-hidden="true">+</span></summary><p>Sim. O sistema abre no navegador do celular e do computador, e dá para deixar o ícone na tela inicial, como um aplicativo.</p></details>
-<details><summary>Preciso saber exatamente o que eu quero?<span class="mais" aria-hidden="true">+</span></summary><p>Não. Basta contar como o trabalho acontece hoje e o que mais dá dor de cabeça. A gente desenha o sistema com você.</p></details>
 </div>
 </div>
 </section>
 
-<section id="final">
-<div class="cx fim">
-<div class="rv">
-<h2>Daqui a um ano, a sua empresa ainda vai <span class="grad">depender do caderno?</span></h2>
-<p>Escolha 3 áreas, aprove o desenho e tenha o seu sistema por R$&nbsp;4.000. A primeira conversa é para entender a sua rotina e dizer se ele resolve.</p>
-<a class="btn b1" href="https://wa.me/5581985647633?text=Ol%C3%A1%2C%20quero%20o%20sistema%20de%20R%24%204.000%20para%20a%20minha%20empresa%20(site%2C%20sistemas%20final)">Quero o meu sistema</a>
-<p class="prova">Você aprova as telas ou recebe o dinheiro de volta.</p>
-</div>
+<section id="final" class="fim">
+<div class="cx">
+<img src="/origo/assets/simbolo-origo.svg" alt="" aria-hidden="true" width="96" height="96" loading="lazy">
+<h2>Feche o caderno. <span class="grad">Abra o seu sistema.</span></h2>
+<p>A primeira conversa é para entender a sua rotina e dizer se um sistema resolve.</p>
+<a class="btn b1 g" href="https://wa.me/5581985647633?text=Ol%C3%A1%2C%20quero%20um%20sistema%20para%20a%20minha%20empresa%20(site%2C%20sistemas%20final)">Conversar no WhatsApp</a>
 </div>
 </section>
 </main>
@@ -213,7 +229,7 @@
 
 </div>
 <a class="wa-flutuante wa-alto" href="https://wa.me/5581985647633?text=Ol%C3%A1%2C%20quero%20falar%20sobre%20um%20sistema%20(site%2C%20sistemas%20bot%C3%A3o%20flutuante)" aria-label="Falar no WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
-<div class="barra" id="barra"><span><strong>R$&nbsp;4.000</strong> sistema com 3 áreas</span><a class="btn b1 p" href="#oferta">Quero o meu</a></div>
+<div class="barra" id="barra"><span>a partir de<strong>R$&nbsp;4.000</strong></span><a class="btn b1 p" href="#oferta">Ver os planos</a></div>
 <script src="/origo/site.js" defer></script>
 <script src="/origo/sistemas.js" defer></script>
 </body>
